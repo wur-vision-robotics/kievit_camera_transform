@@ -13,10 +13,10 @@ add_rules("mode.debug", "mode.release")
 add_requires("opencv", "zeromq", "cppzmq", "nlohmann_json")
 
 for _, entry in ipairs({
-    {name = "nest_to_camera", source = "nest_to_camera.cpp", default = true},
-    {name = "test_geometry", source = "test_geometry.cpp", default = false},
-    {name = "zmq_check", source = "zmq_check.cpp", default = false},
-    {name = "zmq_watch", source = "zmq_watch.cpp", default = false},
+    {name = "nest_to_camera", source = "src/nest_to_camera.cpp", default = true},
+    {name = "test_geometry", source = "tests/test_geometry.cpp", default = false},
+    {name = "zmq_check", source = "tools/zmq_check.cpp", default = false},
+    {name = "zmq_watch", source = "tools/zmq_watch.cpp", default = false},
 }) do
     target(entry.name)
         set_kind("binary")

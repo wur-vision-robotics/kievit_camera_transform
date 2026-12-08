@@ -1,5 +1,5 @@
 #define NEST_NO_MAIN
-#include "nest_to_camera.cpp"
+#include "../src/nest_to_camera.cpp"
 #include <functional>
 
 using namespace nest;
