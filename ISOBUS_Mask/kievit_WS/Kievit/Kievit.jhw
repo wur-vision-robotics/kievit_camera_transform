@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<JetViewSoft-Hardware-Tree>
+  <HardwareList>
+    <Hardware Name="kieVT" ServiceID=".\Device 200x200\Device 200x200.xml" guid="8ee5cb9f-60ea-4399-a7f4-6d7710c74cea" />
+  </HardwareList>
+  <ExternalDataSources>
+    <OpcUaConnections />
+  </ExternalDataSources>
+  <Cameras />
+</JetViewSoft-Hardware-Tree>

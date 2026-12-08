@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<JetView-Project ProductVersion="5.7.1.6514" PlatformID="15" Flags="0" StartPage=".\DM_Main.jvi" StartPageExtended="" NeedsWorkingSet="1" NeedsStartPage="1">
+  <Item NodeName="Languages" guid="e272260e-330e-4eb4-bf62-ec26e9769a7d" />
+  <Item NodeName="Resources" guid="3fca0a23-bef3-4e71-880b-3ce418fd0036">
+    <Item Path=".\Devices_Kievit.jrc" guid="a2085c9f-ef07-4456-bf6d-3501a3441301" Flags="0" ResourceNamespace="Devices_Kievit" ResourceFileType="Hardware Resource" />
+  </Item>
+  <Item NodeName="Visualisation" guid="044d2852-13f6-479b-b4c7-67e764b49202">
+    <Item Path=".\WS_kievit.jvi" guid="9efe2889-3838-4173-8cd4-e1701a564880" Flags="0" />
+    <Item Path=".\DM_Main.jvi" guid="d2c5f263-eab7-457d-8310-3cd2000ba939" Flags="0" />
+  </Item>
+</JetView-Project>

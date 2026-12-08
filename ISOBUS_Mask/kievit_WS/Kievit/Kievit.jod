@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<JetViewSoft-DefaultObjects Version="3.0" ProductVersion="5.7.1.6514" RelatedObjectPool=".\Kievit.jop">
+	<Objects>
+		<Object Class="COutputNumber">
+			<Objects>
+				<Object Class="CFontStyle" JVS-ID="23001" ObjectName="FA_Number"/>
+			</Objects>
+		</Object>
+		<Object Class="COutputText">
+			<Objects>
+				<Object Class="CFontStyle" JVS-ID="23002" ObjectName="FA_Header"/>
+			</Objects>
+		</Object>
+		<Object Class="GraphicObject">
+			<Objects>
+				<Object Class="CLineStyle" JVS-ID="24002" ObjectName="LA_Nest"/>
+				<Object Class="CFillStyle" JVS-ID="25001" ObjectName="FA_Tractor"/>
+			</Objects>
+		</Object>
+	</Objects>
+</JetViewSoft-DefaultObjects>

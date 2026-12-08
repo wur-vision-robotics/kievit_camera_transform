@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<JetView-Resource ProductVersion="0.0.0.0" ResourceFileType="Hardware Resource">
+  <Languages>
+    <Language Name="English" Code="en" Default="True" />
+  </Languages>
+  <ISODevices>
+    <ISODevice guid="8ee5cb9f-60ea-4399-a7f4-6d7710c74cea" />
+  </ISODevices>
+  <Resources></Resources>
+</JetView-Resource>
