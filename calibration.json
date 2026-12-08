@@ -1,0 +1,17 @@
+{
+  "camera_id": 0,
+  "image_size": [4096, 2160],
+  "K": [[2318.84, 0, 2047.5], [0, 2318.84, 1079.5], [0, 0, 1]],
+  "distortion_model": "opencv_pinhole",
+  "distortion": [],
+  "pose": {
+    "position_m": [0.70, 0.06, 0.50],
+    "yaw_deg": 0,
+    "pitch_down_deg": 24.68,
+    "roll_deg": 0
+  },
+  "ground_plane": {
+    "normal": [0, 0, 1],
+    "d_m": 0.90
+  }
+}
